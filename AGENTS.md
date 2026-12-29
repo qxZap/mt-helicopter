@@ -2,14 +2,14 @@
 
 A native Motor Town plugin: one DLL loaded by
 [Plugin Loader](https://github.com/qxZap/mt-plugin-loader). Source is
-`plugins/helicopter.cpp`. `include/` is a copy of the loader's headers; refresh it
+`plugins/heli_main.cpp`. `include/` is a copy of the loader's headers; refresh it
 from mt-plugin-loader when the api version changes.
 
 ## Build and test
 
-`build.bat` (MSVC 2022 x64) writes `out\mt_plugin_Helicopter.dll`. Install to
+`build.bat` (MSVC 2022 x64) writes `out\mt_plugin_AircraftLab.dll`. Install to
 `MotorTown\Binaries\Win64\plugins\` with the game closed. There is no test suite: the
-log `plugins\logs\Helicopter\<timestamp>.log` in that folder is the check, so log what
+log `plugins\logs\AircraftLab\<timestamp>.log` in that folder is the check, so log what
 you need to see in game.
 
 ## Rules

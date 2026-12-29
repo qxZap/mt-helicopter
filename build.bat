@@ -6,5 +6,5 @@ if not exist "%VCVARS%" (echo MSVC 2022 not found: %VCVARS% & exit /b 1)
 call "%VCVARS%" >nul
 cd /d "%~dp0"
 if not exist out\obj mkdir out\obj
-cl /nologo /O2 /MT /EHsc /std:c++17 /LD /Fo:out\obj\ plugins\helicopter.cpp /Fe:out\mt_plugin_Helicopter.dll /link /NOLOGO user32.lib || exit /b 1
+cl /nologo /O2 /MT /EHsc /std:c++17 /LD /Fo:out\obj\ plugins\heli_main.cpp /Fe:out\mt_plugin_AircraftLab.dll /link /NOLOGO user32.lib winmm.lib || exit /b 1
 echo built %~dp0out
